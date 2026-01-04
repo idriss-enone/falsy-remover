@@ -7,3 +7,7 @@ function bouncer(arr) {
   }
   return result;         
 }
+
+console.log(bouncer([false, null, 0, NaN, undefined, ""]));
+console.log(bouncer([7, "ate", "", false, 9]));
+console.log(bouncer(["a", "b", "c"]));
